@@ -87,14 +87,14 @@ a{color:var(--s1)}
   <section class="panel">
     <span class="ex">EXHIBIT 2</span>
     <h3>Who is on the rise</h3>
-    <p class="read">Each dot compares a player's last 3 games with his games before that. Recommended players, the top 12 and the 3 biggest risers are labeled; hover or tap any dot for details. Right means more minutes, up means more fantasy points. The top-right corner is where risers live. Missi and Patrick Williams are left out because they haven't played enough games for a before-and-after comparison.</p>
+    <p class="read">Each dot compares a player's last 3 games with his games before that. Recommended players, the top 12 and the 3 biggest risers are labeled; hover or tap any dot for details. Right means more minutes, up means more fantasy points. The top-right corner is where risers live. Players without enough games for a before-and-after comparison are left out.</p>
     <div id="mom"></div>
   </section>
 
   <section class="panel">
     <span class="ex">EXHIBIT 3</span>
     <h3>Production rate vs. playing time</h3>
-    <p class="read">Fantasy points come from two things: how much a player produces per minute (across) and how many minutes he gets (up). The dashed curves mark 15, 20 and 25 FP per game. Players far to the right with few minutes, like Hyland and Bassey, are the ones who jump if their minutes grow. Players high up but far left, like Sion James, get minutes but don't do much with them.</p>
+    <p class="read">Fantasy points come from two things: how much a player produces per minute (across) and how many minutes he gets (up). The dashed curves mark 15, 20 and 25 FP per game. Players far to the right with few minutes, like Robert Williams and Hyland, are the ones who jump if their minutes grow. Players high up but far left, like LaRavia and Walter, get minutes but don't do much with them.</p>
     <div id="rate"></div>
   </section>
 
@@ -125,13 +125,13 @@ a{color:var(--s1)}
     <h2>How the projection works</h2>
     <div class="notes">
       <div class="panel"><h3>Points per minute</h3><ul>
-        <li>This season's fantasy points per minute, blended with last season's rate. Last season counts as 150 minutes of evidence, so small samples like Missi's 2 games get pulled toward his normal level.</li>
+        <li>This season's fantasy points per minute, blended with last season's rate. Last season counts as 150 minutes of evidence, so small samples get pulled toward his normal level.</li>
         <li>A 20% nudge toward the last 5 games, to catch real improvement.</li></ul></div>
       <div class="panel"><h3>Minutes</h3><ul>
         <li>50% last 3 games, 20% last 5, 30% season. Minutes are the clearest sign of a role change, so recent games count the most.</li>
         <li>Projected FP/G = points per minute × projected minutes.</li></ul></div>
       <div class="panel"><h3>Rest-of-season total</h3><ul>
-        <li>FP/G × team games left × expected availability: 92% for healthy players (normal missed games) and 75% for Missi, who is out with a knee bone bruise and has no return date.</li>
+        <li>FP/G × team games left × expected availability: 92% for healthy players (normal missed games), 85% when Yahoo marks a player Out, and lower custom values for long injuries.</li>
         <li>Limits: there's no injury feed beyond the game logs, no news on depth charts, and nothing from NBA.com, which blocks cloud servers. Check news before you make a move.</li></ul></div>
     </div>
   </section>
