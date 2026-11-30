@@ -44,7 +44,12 @@ def gamelog(pid, season, delay, max_age_hours=6):
 
 def _fold(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().replace(".", "").replace("'", "").strip()
-    return re.sub(r"\s+(jr|sr|ii|iii|iv)$", "", s)
+    s = re.sub(r"\s+(jr|sr|ii|iii|iv)$", "", s)
+    return NAME_ALIASES.get(s, s)
+
+
+# Yahoo name (folded) -> Basketball-Reference name (folded), where the two sites differ.
+NAME_ALIASES = {"ronald holland": "ron holland"}
 
 
 def player_ids(pg_html):
