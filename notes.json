@@ -1,37 +1,37 @@
 {
-  "yahoo_note": "Numbers include Thursday's (Dec 3) games. 'This week' counts games left Dec 4-6 (NBA Cup week: many teams have 0-1 games); 'next week' is Dec 7-13. Every player listed is on waivers (claims clear Dec 5-6). Alex Caruso and Nic Claxton were picked up and have left the pool.",
+  "yahoo_note": "Numbers include Friday's (Dec 4) games. 'This week' counts games left Dec 5-6 (NBA Cup week: most teams have 0-1 games); 'next week' is Dec 7-13. Every player listed is on waivers (claims clear Dec 6-7), so adds made today land for next week.",
   "tiers": {
     "Joan Beringer": [
       "add",
-      "Top add: Gobert (foot) day-to-day"
+      "Top add: 33.3 FP last 3; Gobert (foot) unclear"
     ],
     "Bones Hyland": [
       "add",
-      "Add: 33.9 FP last 3, 23.7 min"
+      "Add: 33.9 FP last 3, 45.8 FP/36"
     ],
     "Julian Champagnie": [
-      "add",
-      "Add: 30.9 min, 3 straight starts"
+      "hold",
+      "Bench Fri (20.8 min); 1 game next wk"
     ],
     "Collin Gillespie": [
       "add",
-      "Add: 25 min, 43% rostered"
+      "Add: 25 min, 42% rostered"
     ],
     "Allen Graves": [
-      "stash",
-      "Stash: starting, 47.1 FP Wed; 3 games next wk"
+      "add",
+      "Add now: 29.7 min, 3 games next wk"
     ],
     "Charles Bassey": [
-      "stash",
-      "Stash: starting C, 3 games next wk"
+      "add",
+      "Add now: starting C, 3 games next wk"
     ],
     "De'Anthony Melton": [
       "watch",
-      "0 games this wk; Curry targets Dec 7"
+      "Curry (oblique) targets Dec 7 return"
     ],
     "Jamal Shead": [
       "watch",
-      "Starting while Quickley (foot) sits"
+      "Starting while Quickley (foot) sits; no update"
     ],
     "Tristan Da Silva": [
       "watch",
@@ -67,7 +67,7 @@
     ],
     "Dominick Barlow": [
       "watch",
-      "Back: sat Wed, 38.3 FP Tue"
+      "Starting; 20.0 FP Fri in 25.2 min"
     ],
     "Precious Achiuwa": [
       "floor",
@@ -78,8 +78,8 @@
       "19.6 FP last 3"
     ],
     "Aaron Wiggins": [
-      "floor",
-      "19.2 FP last 3"
+      "watch",
+      "34.9 FP Fri in 30.9 min; 1 game next wk"
     ],
     "Jordan Goodwin": [
       "watch",
@@ -127,7 +127,7 @@
     ],
     "Kingston Flemings": [
       "pass",
-      "16.7 FP last 3"
+      "28.7 FP Fri; 1 game next wk"
     ],
     "Jordan Poole": [
       "pass",
@@ -160,6 +160,10 @@
     "Sam Merrill": [
       "floor",
       "24.1 FP last 3, 2 games this wk"
+    ],
+    "Sandro Mamukelashvili": [
+      "pass",
+      "18.2 FP last 3"
     ]
   },
   "picks": [
@@ -167,28 +171,37 @@
       "player": "Joan Beringer",
       "tier": "add",
       "points": [
-        "Still the top add. 33.3 fantasy points a game over his last 3, including 50.4 in a start for Rudy Gobert on Wednesday.",
-        "39.1 FP/36 and 26.5 minutes a game over his last 3; projects for 26.0 FP/G, 2nd in the pool.",
-        "Gobert (right foot) is day-to-day with no update since Wednesday. Even with Gobert back, the rate keeps him useful.",
-        "16% rostered (up from 14%). 1 game this week, 2 next."
+        "Still the top add. 33.3 fantasy points a game over his last 3 in 26.5 minutes, including 50.4 in Wednesday's start for Rudy Gobert.",
+        "39.1 FP/36; projects for 26.0 FP/G, 2nd in the pool.",
+        "No new word on Gobert's right foot since he sat Wednesday. Even off the bench, the rate keeps him useful.",
+        "17% rostered. 1 game this week, 2 next."
       ]
     },
     {
       "player": "Bones Hyland",
       "tier": "add",
       "points": [
-        "33.9 fantasy points a game over his last 3 in 23.7 minutes, up from 16.1 for the season.",
+        "33.9 fantasy points a game over his last 3 in 23.7 minutes, up from 16.1 minutes for the season.",
         "45.8 FP/36, the best rate among the main adds. Projects for 25.6 FP/G.",
-        "21% rostered (up from 19%). 1 game this week, 2 next."
+        "His role doesn't depend on Gobert. 22% rostered. 1 game this week, 2 next."
       ]
     },
     {
-      "player": "Julian Champagnie",
+      "player": "Charles Bassey",
       "tier": "add",
       "points": [
-        "Has started the last 3 and played 30.9 minutes a game; 25.3 fantasy points a game over that stretch.",
-        "Projects for 24.1 FP/G and 1,308 rest-of-season points, 6th in the pool.",
-        "Light schedule: 1 game this week, 1 next, so he's a rest-of-season add. 36% rostered."
+        "Moved up from stash: Golden State plays 3 games next week, and a claim today clears in time.",
+        "Starting at center: 22.4 minutes and 25.4 fantasy points a game over his last 3; 44.5 FP/36.",
+        "Projects for 25.7 FP/G and 1,442 rest-of-season points, 2nd in the pool. Curry's return (targeting Dec 7) shouldn't cut a center's minutes much. 25% rostered."
+      ]
+    },
+    {
+      "player": "Allen Graves",
+      "tier": "add",
+      "points": [
+        "Moved up from stash. Toronto rookie has started the last 3 and played 29.7 minutes a game, up from 19.5 for the season.",
+        "27.9 fantasy points a game over his last 3, including 47.1 Wednesday. Projects for 22.8 FP/G.",
+        "3 games next week and only 8% rostered."
       ]
     },
     {
@@ -196,33 +209,15 @@
       "tier": "add",
       "points": [
         "25.0 minutes a game over his last 3, in line with his season average, and 32.3 FP/36.",
-        "Projects for 22.8 FP/G. 21.2 fantasy points a game over his last 3 (30.6 Wednesday, 8.2 Tuesday).",
-        "43% rostered, so he may not last. 1 game this week, 2 next."
-      ]
-    },
-    {
-      "player": "Charles Bassey",
-      "tier": "stash",
-      "points": [
-        "Starting at center: 22.4 minutes and 25.4 fantasy points a game over his last 3.",
-        "44.5 FP/36; projects for 25.7 FP/G, 3rd in the pool by rest-of-season total (1,442).",
-        "Golden State has no games this week, 3 next. Stephen Curry targets Dec 7 or Dec 10; that shouldn't cut a center's minutes much. 25% rostered."
-      ]
-    },
-    {
-      "player": "Allen Graves",
-      "tier": "stash",
-      "points": [
-        "Toronto rookie has started the last 3 and played 29.7 minutes a game, up from 19.5 for the season.",
-        "27.9 fantasy points a game over his last 3, including 47.1 Wednesday.",
-        "Projects for 22.8 FP/G. No games left this week, 3 next. 7% rostered, so there's no rush to drop someone today."
+        "Projects for 22.8 FP/G; 21.2 fantasy points a game over his last 3.",
+        "42% rostered, so he may not last. 1 game this week, 2 next."
       ]
     },
     {
       "player": "Aaron Nesmith",
       "tier": "stash",
       "points": [
-        "New. 33.8 minutes and 26.0 fantasy points a game over his last 3, all starts, up from 28.2 minutes for the season.",
+        "33.8 minutes and 26.0 fantasy points a game over his last 3, all starts, up from 28.2 minutes for the season.",
         "Low rate (26.3 FP/36), but the minutes carry him to a 23.3 FP/G projection.",
         "Indiana has no games this week and 3 next. 14% rostered."
       ]
@@ -231,9 +226,18 @@
       "player": "De'Anthony Melton",
       "tier": "watch",
       "points": [
-        "Still the top rest-of-season projection (27.0 FP/G, 1,515 total) and 29.8 fantasy points a game over his last 3.",
-        "Curry now targets Dec 7 at New Orleans or Dec 10 vs. Denver. If it's the 10th, Melton gets one more full-minutes game.",
-        "Golden State has no games this week. Add only if Curry's return slips; 23% rostered."
+        "Still the top projection (27.0 FP/G, 1,515 rest-of-season points) and 29.8 fantasy points a game over his last 3.",
+        "Stephen Curry (torn oblique, out since Nov. 11) is targeting Dec. 7 at New Orleans after a clean scrimmage, which would cut Melton's minutes.",
+        "Add only if Curry's return slips. 23% rostered; 0 games this week, 3 next."
+      ]
+    },
+    {
+      "player": "Julian Champagnie",
+      "tier": "hold",
+      "points": [
+        "Dropped from the adds. Came off the bench Friday and played 20.8 minutes after three straight starts (28.4 fantasy points).",
+        "Projection fell to 23.3 FP/G, and San Antonio has 0 games left this week and only 1 next.",
+        "Fine to keep if you have him; not worth a claim this week. 37% rostered."
       ]
     }
   ]
