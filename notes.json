@@ -1,17 +1,17 @@
 {
-  "yahoo_note": "Numbers include Friday's (Dec 4) games. 'This week' counts games left Dec 5-6 (NBA Cup week: most teams have 0-1 games); 'next week' is Dec 7-13. Every player listed is on waivers (claims clear Dec 6-7), so adds made today land for next week.",
+  "yahoo_note": "Numbers include Saturday's (Dec 5) games. 'This week' is just today, Sunday Dec 6; 'next week' is Dec 7-13. Every player listed is on waivers, so claims made today land for next week.",
   "tiers": {
     "Joan Beringer": [
-      "add",
-      "Top add: 33.3 FP last 3; Gobert (foot) unclear"
+      "watch",
+      "Gobert cleared Sun; back to bench"
     ],
     "Bones Hyland": [
       "add",
-      "Add: 33.9 FP last 3, 45.8 FP/36"
+      "Top add: 33.9 FP last 3, 45.8 FP/36"
     ],
     "Julian Champagnie": [
       "hold",
-      "Bench Fri (20.8 min); 1 game next wk"
+      "Bench Fri (20.8 min)"
     ],
     "Collin Gillespie": [
       "add",
@@ -27,11 +27,11 @@
     ],
     "De'Anthony Melton": [
       "watch",
-      "Curry (oblique) targets Dec 7 return"
+      "Curry (oblique) targets Mon Dec 7 return"
     ],
     "Jamal Shead": [
       "watch",
-      "Starting while Quickley (foot) sits; no update"
+      "45.7 FP in Wed start; Quickley (foot) no update"
     ],
     "Tristan Da Silva": [
       "watch",
@@ -42,12 +42,12 @@
       "16.9 FP last 3, 8.4 Wed"
     ],
     "Aaron Nesmith": [
-      "stash",
-      "Stash: 33.8 min, 3 games next wk"
+      "add",
+      "Add now: 33.8 min, 3 games next wk"
     ],
     "Terrence Shannon Jr.": [
       "watch",
-      "29.7 min; may slip when Gobert returns"
+      "29.7 min; Gobert back Sun"
     ],
     "Jaxson Hayes": [
       "floor",
@@ -55,7 +55,7 @@
     ],
     "Tari Eason": [
       "watch",
-      "Volatile: 12-36 FP last 4"
+      "Questionable; 9-36 FP last 5"
     ],
     "Kris Dunn": [
       "hold",
@@ -75,11 +75,11 @@
     ],
     "Kevin Huerter": [
       "hold",
-      "19.6 FP last 3"
+      "30.6 min Sat with Cade out; 20.8 FP last 3"
     ],
     "Aaron Wiggins": [
       "watch",
-      "34.9 FP Fri in 30.9 min; 1 game next wk"
+      "34.9 FP Fri in 30.9 min; 2 games next wk"
     ],
     "Jordan Goodwin": [
       "watch",
@@ -91,19 +91,19 @@
     ],
     "Robert Williams": [
       "pass",
-      "Out Thu; ~18 min when healthy"
+      "~17 min; 16.5 FP Sat"
     ],
     "Caleb Martin": [
       "pass",
-      "Doubtful; no games Dec 7-13"
+      "Out; 1 game next wk"
     ],
     "Draymond Green": [
       "floor",
-      "Steady; 0 games this wk"
+      "Steady 25 min; 3 games next wk"
     ],
     "Jaylon Tyson": [
       "watch",
-      "27.9 min last 3; 2 games this wk"
+      "27.9 min last 3, 25.7 FP/36"
     ],
     "Oso Ighodaro": [
       "hold",
@@ -127,7 +127,7 @@
     ],
     "Kingston Flemings": [
       "pass",
-      "28.7 FP Fri; 1 game next wk"
+      "28.7 FP Fri; 28.1 FP/36"
     ],
     "Jordan Poole": [
       "pass",
@@ -147,7 +147,7 @@
     ],
     "Danny Wolf": [
       "floor",
-      "25.1 min, 17.6 FP last 3"
+      "Starting; 3 games next wk, 17.6 FP last 3"
     ],
     "Keaton Wagler": [
       "pass",
@@ -159,67 +159,94 @@
     ],
     "Sam Merrill": [
       "floor",
-      "24.1 FP last 3, 2 games this wk"
+      "24.1 FP last 3"
     ],
     "Sandro Mamukelashvili": [
       "pass",
       "18.2 FP last 3"
+    ],
+    "Paul Reed": [
+      "stash",
+      "Stash: 39.6 FP/36; ankle sprain Sat, day-to-day"
+    ],
+    "Isaiah Stewart": [
+      "pass",
+      "33.4 FP Sat, but ~19 min"
+    ],
+    "Jake LaRavia": [
+      "pass",
+      "Minutes falling: 18.7 Wed"
+    ],
+    "Herbert Jones": [
+      "pass",
+      "Inactive since Nov 29; 22.5 FP/36"
+    ],
+    "Matisse Thybulle": [
+      "pass",
+      "11.3 min Wed; 14.5 FP last 3"
+    ],
+    "Justin Champagnie": [
+      "pass",
+      "Foot surgery; aiming for All-Star break"
+    ],
+    "Obi Toppin": [
+      "pass",
+      "15.6 FP last 3"
     ]
   },
   "picks": [
     {
-      "player": "Joan Beringer",
-      "tier": "add",
-      "points": [
-        "Still the top add. 33.3 fantasy points a game over his last 3 in 26.5 minutes, including 50.4 in Wednesday's start for Rudy Gobert.",
-        "39.1 FP/36; projects for 26.0 FP/G, 2nd in the pool.",
-        "No new word on Gobert's right foot since he sat Wednesday. Even off the bench, the rate keeps him useful.",
-        "17% rostered. 1 game this week, 2 next."
-      ]
-    },
-    {
       "player": "Bones Hyland",
       "tier": "add",
       "points": [
-        "33.9 fantasy points a game over his last 3 in 23.7 minutes, up from 16.1 minutes for the season.",
-        "45.8 FP/36, the best rate among the main adds. Projects for 25.6 FP/G.",
-        "His role doesn't depend on Gobert. 22% rostered. 1 game this week, 2 next."
-      ]
-    },
-    {
-      "player": "Charles Bassey",
-      "tier": "add",
-      "points": [
-        "Moved up from stash: Golden State plays 3 games next week, and a claim today clears in time.",
-        "Starting at center: 22.4 minutes and 25.4 fantasy points a game over his last 3; 44.5 FP/36.",
-        "Projects for 25.7 FP/G and 1,442 rest-of-season points, 2nd in the pool. Curry's return (targeting Dec 7) shouldn't cut a center's minutes much. 25% rostered."
+        "Now the top add. 33.9 fantasy points a game over his last 3 in 23.7 minutes, up from 16.1 for the season.",
+        "45.8 FP/36, the best rate among the adds. Projects for 25.6 FP/G.",
+        "His role doesn't depend on Gobert, who is back Sunday. 24% rostered. Plays today, plus 2 games next week."
       ]
     },
     {
       "player": "Allen Graves",
       "tier": "add",
       "points": [
-        "Moved up from stash. Toronto rookie has started the last 3 and played 29.7 minutes a game, up from 19.5 for the season.",
+        "Toronto rookie has started 3 straight and played 29.7 minutes a game, up from 19.5 for the season.",
         "27.9 fantasy points a game over his last 3, including 47.1 Wednesday. Projects for 22.8 FP/G.",
         "3 games next week and only 8% rostered."
+      ]
+    },
+    {
+      "player": "Aaron Nesmith",
+      "tier": "add",
+      "points": [
+        "Moved up from stash: a claim today clears in time for Indiana's 3 games next week.",
+        "33.8 minutes and 26.0 fantasy points a game over his last 3, all starts.",
+        "Low rate (26.3 FP/36), but the minutes carry him to a 23.3 FP/G projection. 14% rostered."
       ]
     },
     {
       "player": "Collin Gillespie",
       "tier": "add",
       "points": [
-        "25.0 minutes a game over his last 3, in line with his season average, and 32.3 FP/36.",
-        "Projects for 22.8 FP/G; 21.2 fantasy points a game over his last 3.",
-        "42% rostered, so he may not last. 1 game this week, 2 next."
+        "25.0 minutes a game over his last 3, in line with his season, and started Wednesday (30.6 FP).",
+        "Projects for 22.8 FP/G at 32.3 FP/36.",
+        "42% rostered, so he may not last. Plays today, plus 2 games next week."
       ]
     },
     {
-      "player": "Aaron Nesmith",
+      "player": "Paul Reed",
       "tier": "stash",
       "points": [
-        "33.8 minutes and 26.0 fantasy points a game over his last 3, all starts, up from 28.2 minutes for the season.",
-        "Low rate (26.3 FP/36), but the minutes carry him to a 23.3 FP/G projection.",
-        "Indiana has no games this week and 3 next. 14% rostered."
+        "New to the pool (56% rostered, likely just dropped). 39.6 FP/36 and 27.8 fantasy points a game this season.",
+        "Detroit is without Cade Cunningham (knee) and Jalen Duren (hamstring, ankle), so his role is big when healthy: 28.4 and 36.9 FP in his two games before Saturday.",
+        "Sprained his right ankle Saturday vs. Boston (12 min, 9.2 FP) and is day-to-day. Worth a claim if you have a spare spot; 2 games next week."
+      ]
+    },
+    {
+      "player": "Joan Beringer",
+      "tier": "watch",
+      "points": [
+        "Dropped from top add. Rudy Gobert (foot) is off the injury report for Sunday, so Beringer goes back to the bench.",
+        "His 33.3 fantasy points a game over his last 3 leans on a 50.4-point start; off the bench he played 13-22 minutes for 10-28 points.",
+        "Good rate (39.1 FP/36) keeps him on the radar if Gobert sits again. 18% rostered."
       ]
     },
     {
@@ -227,17 +254,17 @@
       "tier": "watch",
       "points": [
         "Still the top projection (27.0 FP/G, 1,515 rest-of-season points) and 29.8 fantasy points a game over his last 3.",
-        "Stephen Curry (torn oblique, out since Nov. 11) is targeting Dec. 7 at New Orleans after a clean scrimmage, which would cut Melton's minutes.",
-        "Add only if Curry's return slips. 23% rostered; 0 games this week, 3 next."
+        "Stephen Curry (torn oblique) is targeting Monday at New Orleans, with Dec. 10 as the backup date. That would cut Melton's minutes.",
+        "Add only if Curry's return slips. 22% rostered; 3 games next week."
       ]
     },
     {
-      "player": "Julian Champagnie",
-      "tier": "hold",
+      "player": "Jamal Shead",
+      "tier": "watch",
       "points": [
-        "Dropped from the adds. Came off the bench Friday and played 20.8 minutes after three straight starts (28.4 fantasy points).",
-        "Projection fell to 23.3 FP/G, and San Antonio has 0 games left this week and only 1 next.",
-        "Fine to keep if you have him; not worth a claim this week. 37% rostered."
+        "Started Wednesday with Immanuel Quickley (foot) out and posted 45.7 fantasy points in 36.6 minutes.",
+        "Before that, 18.5-19.8 minutes off the bench. 33.6 FP/36; projects for 22.7 FP/G.",
+        "No update on Quickley. If he stays out, Shead is an add for Toronto's 3 games next week. 12% rostered."
       ]
     }
   ]
