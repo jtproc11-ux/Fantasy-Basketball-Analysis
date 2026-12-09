@@ -1,5 +1,5 @@
 {
-  "yahoo_note": "Numbers include Monday's (Dec 7) games. 'This week' is Mon Dec 7 - Sun Dec 13; most teams have 2 games left. Every player listed is on waivers, so a claim placed today clears Wednesday (Dec 9).",
+  "yahoo_note": "Numbers include Tuesday's (Dec 8) games. 'This week' is Mon Dec 7 - Sun Dec 13; most teams have 2 games left. Yahoo shows every listed player on waivers through today (Dec 9). Paul Reed has left the free agent pool, so he's probably been claimed.",
   "tiers": {
     "Bones Hyland": [
       "add",
@@ -11,27 +11,23 @@
     ],
     "Collin Gillespie": [
       "add",
-      "35.2 FP Sun; 42% rostered"
+      "Two starts: 30.6, 35.2 FP; 42% rostered"
     ],
     "Allen Graves": [
       "watch",
-      "Down: 20 min, 9.8 FP Mon with Quickley back"
+      "9.8 FP in 20 min Mon; Barrett near return"
     ],
     "Aaron Nesmith": [
       "add",
-      "32.1 min; 24.4 FP Mon"
+      "32.1 min last 3 as a starter"
     ],
     "Scoot Henderson": [
       "add",
-      "31.8 min; Lillard, Holiday still out"
-    ],
-    "Paul Reed": [
-      "stash",
-      "39.6 FP/36; ankle, day-to-day"
+      "31.8 min last 3; Lillard, Holiday out"
     ],
     "De'Anthony Melton": [
       "floor",
-      "Bench with Curry back: 22 min, 23.5 FP Mon"
+      "Bench with Curry back: 23.5 FP in 22 min"
     ],
     "Joan Beringer": [
       "watch",
@@ -47,7 +43,7 @@
     ],
     "Julian Champagnie": [
       "hold",
-      "28.0 min, 26.5 FP last 3"
+      "Bench Tue: 17.4 FP in 31.9 min"
     ],
     "Kevin Huerter": [
       "hold",
@@ -79,7 +75,7 @@
     ],
     "Kingston Flemings": [
       "pass",
-      "25.8 min but 28.1 FP/36"
+      "10.5 FP Tue in 24.8 min"
     ],
     "Dominick Barlow": [
       "watch",
@@ -99,11 +95,11 @@
     ],
     "Isaiah Stewart": [
       "pass",
-      "~20 min a game"
+      "19.2 FP Tue; ~19 min a game"
     ],
     "Danny Wolf": [
       "add",
-      "New: 38.0 FP Mon as a starter"
+      "32.7, 38.0 FP in his last 2 starts"
     ],
     "Trey Lyles": [
       "pass",
@@ -119,7 +115,7 @@
     ],
     "Caleb Martin": [
       "pass",
-      "Out; 1 game this wk"
+      "Out (ankle); 1 game this wk"
     ],
     "Sam Merrill": [
       "floor",
@@ -147,7 +143,7 @@
     ],
     "Gui Santos": [
       "pass",
-      "Started Mon; 18.9 FP/G projection"
+      "Started Mon, 22.1 FP; 18.9 FP/G proj."
     ],
     "Ja'Kobe Walter": [
       "pass",
@@ -159,7 +155,15 @@
     ],
     "Meleek Thomas": [
       "pass",
-      "Questionable; 21.3 FP/G season"
+      "Questionable (illness); 19.7 FP last 3"
+    ],
+    "Buddy Hield": [
+      "pass",
+      "Starter but streaky: 7.2 to 43.2 FP"
+    ],
+    "Mitchell Robinson": [
+      "watch",
+      "30.0 FP Tue off the bench in 21 min"
     ]
   },
   "picks": [
@@ -168,26 +172,26 @@
       "tier": "add",
       "points": [
         "Still the top add. 37.3 fantasy points a game over his last 3 in 25.1 minutes, up from 21.0 for the season.",
-        "45.6 FP/36, the best rate on the list. Projects for 27.1 FP/G, tied for the top rest-of-season total (1,446).",
-        "31% rostered. 2 games left this week, 3 next week."
+        "45.6 FP/36, the best rate on the list. Projects for 27.1 FP/G, the highest on the board.",
+        "32% rostered. 2 games left this week, 3 next week."
       ]
     },
     {
       "player": "Terrence Shannon Jr.",
       "tier": "add",
       "points": [
-        "Starting: 31.9 minutes and 26.3 fantasy points a game over his last 3, including 33.9 in 36 minutes Sunday.",
+        "Five straight starts. 31.9 minutes and 26.3 fantasy points a game over his last 3, including 33.9 in 36 minutes Sunday.",
         "Projects for 25.2 FP/G at 32.3 FP/36.",
-        "Risk: his minutes may dip once Jaden McDaniels is back from illness. 22% rostered."
+        "Risk: his minutes may dip when Jaden McDaniels is fully back. No news on McDaniels yet. 22% rostered."
       ]
     },
     {
       "player": "Collin Gillespie",
       "tier": "add",
       "points": [
-        "35.2 fantasy points in 32 minutes as a starter Sunday; 24.7 a game over his last 3, close to his season mark (22.9).",
-        "Steady role: 26.2 minutes last 3 vs. 25.3 for the season. Projects for 24.3 FP/G.",
-        "42% rostered, so he may not last. 2 games left this week, 4 next week."
+        "Started his last 2 games: 30.6 and 35.2 fantasy points in 29 and 32 minutes.",
+        "24.7 a game over his last 3, above his season mark (22.9). Projects for 24.3 FP/G.",
+        "42% rostered, the most on this list, so he may not last. 4 games next week."
       ]
     },
     {
@@ -195,44 +199,44 @@
       "tier": "add",
       "points": [
         "31.8 minutes and 27.1 fantasy points a game over his last 3, up from 25.1 minutes for the season.",
-        "Damian Lillard (calf) and Jrue Holiday (shoulder) are still out, so the big minutes should hold for now.",
-        "Low rate (26.6 FP/36); value drops when either guard returns. Projects for 24.6 FP/G, 29% rostered."
-      ]
-    },
-    {
-      "player": "Aaron Nesmith",
-      "tier": "add",
-      "points": [
-        "Starting: 32.1 minutes a game over his last 3, and 24.4 fantasy points in 30 minutes Monday.",
-        "Low rate (26.5 FP/36), but the minutes carry him to a 23.0 FP/G projection.",
-        "15% rostered. 2 games left this week."
+        "Damian Lillard (calf) and Jrue Holiday (shoulder) were both out as of Dec 5. No newer update, so check before Portland's next game.",
+        "Low rate (26.6 FP/36), so his value drops when either guard returns. Projects for 24.6 FP/G, 29% rostered."
       ]
     },
     {
       "player": "Danny Wolf",
       "tier": "add",
       "points": [
-        "New. Started Monday and posted 38.0 fantasy points in 26 minutes.",
-        "28.3 fantasy points a game over his last 3, all starts, up from 19.5 for the season. Projects for 21.3 FP/G.",
-        "Has missed 5 games this season, so there's some health risk. 9% rostered; 4 games next week."
+        "32.7 and 38.0 fantasy points in his last 2 starts, both in about 26 minutes.",
+        "28.3 a game over his last 3, up from 19.5 for the season. Projects for 21.3 FP/G.",
+        "Has missed 5 games this season, so there's some health risk. 11% rostered, 4 games next week."
       ]
     },
     {
-      "player": "Paul Reed",
-      "tier": "stash",
+      "player": "Aaron Nesmith",
+      "tier": "add",
       "points": [
-        "39.6 FP/36 and 27.8 fantasy points a game this season, with Jalen Duren also out in Detroit.",
-        "Still day-to-day with the right ankle sprain from Saturday. Detroit hasn't played since, so no update yet.",
-        "Worth a claim if you have a spare spot. 49% rostered."
+        "Starting every game: 32.1 minutes a game over his last 3, and 24.4 fantasy points Monday.",
+        "Low rate (26.5 FP/36), but the minutes carry him to a 23.0 FP/G projection.",
+        "15% rostered. 2 games left this week."
+      ]
+    },
+    {
+      "player": "De'Anthony Melton",
+      "tier": "floor",
+      "points": [
+        "The model ties him for the best rest-of-season total (1,446) because of his strong late-November run as a starter.",
+        "With Stephen Curry back he came off the bench Monday: 23.5 fantasy points in 21.9 minutes.",
+        "A solid floor at 36.3 FP/36, but expect about 22-24 minutes now, not 27-30. 23% rostered."
       ]
     },
     {
       "player": "Allen Graves",
       "tier": "watch",
       "points": [
-        "Moved down from add. He started Monday but played only 20 minutes for 9.8 fantasy points once Immanuel Quickley returned.",
-        "His last 3 still look good (27.4 FP, 28.7 minutes), but Monday is the better guide to his role now.",
-        "RJ Barrett (hamstring) could return as soon as Thursday, which would cut his minutes again. 14% rostered."
+        "Started Monday but played only 20 minutes for 9.8 fantasy points with Immanuel Quickley back.",
+        "His last 3 still average 27.4 FP in 28.7 minutes, but Monday is the better guide to his role now.",
+        "RJ Barrett (hamstring) was questionable Monday and is close to returning, which would cut his minutes again. 13% rostered."
       ]
     }
   ]
