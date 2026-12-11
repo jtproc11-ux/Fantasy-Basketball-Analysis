@@ -1,239 +1,239 @@
 {
-  "yahoo_note": "Numbers include Tuesday's (Dec 8) games; there were no games for these teams Wednesday. 'This week' is Mon Dec 7 - Sun Dec 13; most teams have 2 games left. Waivers clear Dec 11. Collin Gillespie and Scoot Henderson have left the free agent pool, so they've probably been claimed. Terrence Shannon Jr. and Joan Beringer are both questionable for Thursday with knee problems.",
+  "yahoo_note": "Numbers include Thursday's (Dec 10) games. 'This week' is Mon Dec 7 - Sun Dec 13; most teams have 1 game left (Lakers have none). Waivers clear Dec 12. De'Anthony Melton (back spasms) and Draymond Green (neck) were late scratches Thursday and are day-to-day. Joan Beringer was ruled out Thursday with left knee soreness and is day-to-day. Terrence Shannon Jr. played through his knee bruise.",
   "tiers": {
+    "Danny Wolf": [
+      "add",
+      "Top add: 47.9 FP in 33 min Thu; 5 straight starts"
+    ],
     "Bones Hyland": [
       "add",
-      "Top add: 37.3 FP last 3, 45.6 FP/36"
-    ],
-    "Terrence Shannon Jr.": [
-      "watch",
-      "Questionable Thu (knee bruise)"
-    ],
-    "Allen Graves": [
-      "watch",
-      "9.8 FP in 20 min Mon; Barrett near return"
+      "33.0 FP last 3, 45.0 FP/36"
     ],
     "Aaron Nesmith": [
       "add",
-      "4 straight starts, 32.1 min last 3"
+      "5 straight starts, 31.8 min last 3"
     ],
-    "De'Anthony Melton": [
+    "Jamal Shead": [
       "floor",
-      "Bench with Curry back: 23.5 FP in 22 min"
+      "Back on bench: 19.6, 17.4 FP last 2"
+    ],
+    "Gui Santos": [
+      "watch",
+      "2 straight starts, 26.9 FP last 3"
+    ],
+    "Terrence Shannon Jr.": [
+      "watch",
+      "Played through knee: 12.0 FP in 24 min"
     ],
     "Joan Beringer": [
       "watch",
-      "Questionable Thu (sore knee)"
+      "Out Thu (knee), day-to-day"
     ],
-    "Jamal Shead": [
-      "add",
-      "28.3 FP last 3; 4 games next wk"
-    ],
-    "Precious Achiuwa": [
-      "floor",
-      "34.7 FP/36 in ~23 min"
-    ],
-    "Julian Champagnie": [
-      "hold",
-      "Bench Tue: 17.4 FP in 31.9 min"
-    ],
-    "Kevin Huerter": [
-      "hold",
-      "27.9 min, 20.8 FP last 3"
-    ],
-    "Isaiah Jackson": [
-      "pass",
-      "44.0 FP/36 but ~18 min"
+    "De'Anthony Melton": [
+      "watch",
+      "Late scratch Thu (back spasms)"
     ],
     "Draymond Green": [
-      "floor",
-      "26.5 FP Mon with Curry back"
-    ],
-    "Kris Dunn": [
       "hold",
-      "14.8 FP last 3"
+      "Late scratch Thu (neck), day-to-day"
     ],
-    "Max Strus": [
-      "hold",
-      "27.1 min, 16.3 FP last 3"
-    ],
-    "Robert Williams": [
+    "Allen Graves": [
       "pass",
-      "~18 min a game"
+      "15 min, 10.1 FP Thu"
     ],
     "Tari Eason": [
       "watch",
-      "19.5 min last 3; 20.9 FP"
-    ],
-    "Kingston Flemings": [
-      "pass",
-      "10.5 FP Tue in 24.8 min"
-    ],
-    "Dominick Barlow": [
-      "watch",
-      "31.1 FP last 3; only 2 games this wk"
-    ],
-    "Kenrich Williams": [
-      "pass",
-      "18.5 FP last 3"
-    ],
-    "T.J. McConnell": [
-      "pass",
-      "13.8 min a game"
-    ],
-    "Reed Sheppard": [
-      "pass",
-      "20.1 min, 23.9 FP last 3"
-    ],
-    "Isaiah Stewart": [
-      "pass",
-      "19.2 FP Tue; ~19 min a game"
-    ],
-    "Danny Wolf": [
-      "add",
-      "4 straight starts; 32.7, 38.0 FP last 2"
-    ],
-    "Trey Lyles": [
-      "pass",
-      "Started Sun only because McDaniels was ill"
-    ],
-    "Jordan Goodwin": [
-      "pass",
-      "11.4 FP last 3"
-    ],
-    "Noah Clowney": [
-      "pass",
-      "24.1 min, 19.1 FP last 3"
-    ],
-    "Caleb Martin": [
-      "pass",
-      "Out (ankle); 1 game this wk"
-    ],
-    "Sam Merrill": [
-      "floor",
-      "26.9 FP last 3 in 26.1 min"
-    ],
-    "Oso Ighodaro": [
-      "pass",
-      "15.6 FP last 3"
-    ],
-    "Jaylon Tyson": [
-      "pass",
-      "27.7 min but 13.6 FP last 3"
-    ],
-    "Keaton Wagler": [
-      "pass",
-      "19.7 FP last 3"
-    ],
-    "Obi Toppin": [
-      "pass",
-      "25.7 FP Mon, ~19 min norm"
-    ],
-    "Sandro Mamukelashvili": [
-      "pass",
-      "20.1 FP last 3; 1 game this wk"
-    ],
-    "Gui Santos": [
-      "pass",
-      "Started Mon, 22.1 FP; 18.9 FP/G proj."
-    ],
-    "Ja'Kobe Walter": [
-      "pass",
-      "27.9 min but 15.2 FP last 3"
-    ],
-    "Meleek Thomas": [
-      "pass",
-      "Questionable (illness); 19.7 FP last 3"
-    ],
-    "Buddy Hield": [
-      "pass",
-      "Starter but streaky: 7.2 to 43.2 FP"
-    ],
-    "Mitchell Robinson": [
-      "watch",
-      "30.0 FP Tue off the bench in 21 min"
+      "29.2 FP Thu in 22 min; 4 games next wk"
     ],
     "Brayden Burries": [
       "pass",
-      "Minutes down: 18.7 last 3 vs 23.3 season"
+      "Bench role, 22.5 min last 3"
+    ],
+    "Kevin Huerter": [
+      "hold",
+      "29.3 min, 21.4 FP last 3"
+    ],
+    "Julian Champagnie": [
+      "hold",
+      "Bench last 2: 19.9 FP last 3"
+    ],
+    "Buddy Hield": [
+      "pass",
+      "Back to bench Thu; 7.2 to 43.2 FP swings"
+    ],
+    "Dominick Barlow": [
+      "watch",
+      "27.8 FP last 3; only 2 games next wk"
+    ],
+    "Jordan Goodwin": [
+      "pass",
+      "Swings: 1.9 to 27.3 FP"
+    ],
+    "Precious Achiuwa": [
+      "floor",
+      "34.8 FP/36 but 19 min last 3"
+    ],
+    "Reed Sheppard": [
+      "pass",
+      "20.6 min, 23.8 FP last 3"
+    ],
+    "Kingston Flemings": [
+      "pass",
+      "Starter but 20.4 FP last 3"
+    ],
+    "Robert Williams": [
+      "pass",
+      "~17 min a game"
+    ],
+    "Meleek Thomas": [
+      "pass",
+      "Inactive 2 straight (illness)"
+    ],
+    "T.J. McConnell": [
+      "pass",
+      "17.1 min a game"
+    ],
+    "Trey Lyles": [
+      "pass",
+      "Back to bench: 25.9 FP in 23 min Thu"
+    ],
+    "Ja'Kobe Walter": [
+      "pass",
+      "Lost his start; 13.6 FP last 3"
+    ],
+    "Noah Clowney": [
+      "pass",
+      "28.2 min but 17.9 FP last 3"
+    ],
+    "Isaiah Jackson": [
+      "pass",
+      "43.9 FP/36 but ~16 min"
+    ],
+    "Kenrich Williams": [
+      "pass",
+      "19.3 FP last 3"
+    ],
+    "Keaton Wagler": [
+      "pass",
+      "22.8 FP last 3, streaky"
+    ],
+    "Mitchell Robinson": [
+      "watch",
+      "30.0 FP last game; ~20 min"
+    ],
+    "Kris Dunn": [
+      "pass",
+      "14.4 FP last 3"
     ],
     "Brandon Williams": [
       "pass",
-      "~16 min a game"
+      "~17 min a game"
+    ],
+    "Obi Toppin": [
+      "pass",
+      "18.5 FP last 3"
+    ],
+    "Isaiah Stewart": [
+      "pass",
+      "~19 min a game"
+    ],
+    "Jaylon Tyson": [
+      "pass",
+      "Lost his start; 13.8 FP last 3"
+    ],
+    "Max Strus": [
+      "pass",
+      "15.0 FP last 3"
+    ],
+    "DeMar DeRozan": [
+      "pass",
+      "21.0 FP last 3 off the bench"
+    ],
+    "Matisse Thybulle": [
+      "pass",
+      "30.5 FP Thu, but 17.4 last 3; no games left this wk"
+    ],
+    "Taylor Hendricks": [
+      "pass",
+      "19.4 FP last 3"
+    ],
+    "Bobby Portis": [
+      "pass",
+      "~17 min, 18.4 FP last 3"
     ]
   },
   "picks": [
     {
-      "player": "Bones Hyland",
-      "tier": "add",
-      "points": [
-        "Still the top add. 37.3 fantasy points a game over his last 3 in 25.1 minutes, up from 21.0 for the season.",
-        "45.6 FP/36, the best rate on the list. Projects for 27.1 FP/G, the highest on the board.",
-        "Terrence Shannon Jr. is questionable Thursday with a knee bone bruise. If he sits, Hyland is the likely starter.",
-        "33% rostered and climbing. 2 games left this week, 3 next week."
-      ]
-    },
-    {
       "player": "Danny Wolf",
       "tier": "add",
       "points": [
-        "Has started 4 straight games. 32.7 and 38.0 fantasy points in the last 2, both in about 26 minutes.",
-        "28.3 a game over his last 3, up from 19.5 for the season. Projects for 21.3 FP/G.",
-        "Has missed 5 games this season, so there's some health risk. 12% rostered, 4 games next week."
+        "New top add. 47.9 fantasy points in 33 minutes Thursday, his 5th straight start.",
+        "Last 3 games: 32.7, 38.0, 47.9 (39.5 a game), up from 17.3 before that.",
+        "Projects for 24.9 FP/G. 4 games next week. Only 17% rostered.",
+        "Has missed 5 games this season, so there's some health risk."
+      ]
+    },
+    {
+      "player": "Bones Hyland",
+      "tier": "add",
+      "points": [
+        "Still a top add, now second. 24.1 fantasy points in 24 minutes Thursday, a quieter night.",
+        "33.0 a game over his last 3 and 45.0 FP/36, the best rate on the list. Highest projection at 27.6 FP/G.",
+        "Beringer (knee) and Shannon (knee) are banged up, which keeps his minutes up. 34% rostered; 3 games next week."
       ]
     },
     {
       "player": "Aaron Nesmith",
       "tier": "add",
       "points": [
-        "Has started 4 straight games at 30-35 minutes each, 32.1 a game over his last 3.",
-        "Low rate (26.5 FP/36), but the minutes carry him to a 23.0 FP/G projection. Last 4 games: 36.2, 18.5, 23.3, 24.4.",
-        "15% rostered. 2 games left this week."
+        "5 straight starts at 30-35 minutes. 29.2 fantasy points in 33 minutes Thursday.",
+        "Low rate (26.8 FP/36), but the minutes carry him to a 23.7 FP/G projection.",
+        "Steady: every game in the last 5 between 18.5 and 36.2. 15% rostered; 3 games next week."
+      ]
+    },
+    {
+      "player": "Gui Santos",
+      "tier": "watch",
+      "points": [
+        "Has started the last 2 games: 22.1 and 28.2 fantasy points in 22-24 minutes.",
+        "Draymond Green (neck) is day-to-day, which could keep Santos in the starting lineup.",
+        "Projects for 20.1 FP/G. Worth a claim only if Green misses more time. 8% rostered; 4 games next week."
       ]
     },
     {
       "player": "Jamal Shead",
-      "tier": "add",
+      "tier": "floor",
       "points": [
-        "Moved up from watch now that Gillespie and Henderson are gone. 28.3 fantasy points a game over his last 3 in 27.2 minutes.",
-        "Swings with his role: 45.7 in a 36.6-minute start, but 15.6-19.6 in his bench games.",
-        "Good rate (33.3 FP/36) and 4 games next week. Projects for 23.4 FP/G. 12% rostered."
+        "Down from add yesterday. Back on the bench Thursday: 17.4 fantasy points in 21 minutes.",
+        "His 27.6 last-3 average leans on one 45.7-point start. Bench games are 15.6-19.6.",
+        "Decent floor with 4 games next week (23.6 FP/G projection), but not a priority. 12% rostered."
       ]
     },
     {
       "player": "Terrence Shannon Jr.",
       "tier": "watch",
       "points": [
-        "Was an add yesterday. Now questionable Thursday vs. Sacramento with a left knee bone bruise.",
-        "When healthy he's been strong: five straight starts, 31.9 minutes and 26.3 fantasy points a game over his last 3.",
-        "Bone bruises can linger. Check Thursday's status before claiming. 22% rostered."
-      ]
-    },
-    {
-      "player": "De'Anthony Melton",
-      "tier": "floor",
-      "points": [
-        "Ties Hyland for the best rest-of-season total (1,446) thanks to his late-November run as a starter.",
-        "With Stephen Curry back he came off the bench Monday: 23.5 fantasy points in 21.9 minutes.",
-        "A solid floor at 36.3 FP/36, but expect about 22-24 minutes now, not 27-30. 22% rostered."
+        "Played through his knee bone bruise Thursday but managed only 12.0 fantasy points in 24 minutes.",
+        "Before that he averaged about 27 FP in 30-36 minutes as a starter.",
+        "Wait one more game to see if the knee is limiting him. 22% rostered."
       ]
     },
     {
       "player": "Joan Beringer",
       "tier": "watch",
       "points": [
-        "Questionable Thursday with a sore left knee. He hasn't missed a game this season.",
-        "33.4 fantasy points a game over his last 3, helped by a 50.4-point start. Back on the bench Sunday: 21.3 in 15.9 minutes.",
-        "Big rate (39.5 FP/36), but he needs a starter to sit to get real minutes. 20% rostered."
+        "Ruled out Thursday with left knee soreness, his first missed game. Listed day-to-day.",
+        "Big rate (39.5 FP/36) but mostly a bench player: 15-22 minutes when he doesn't start.",
+        "Claim only if the knee checks out and he gets starts. 19% rostered."
       ]
     },
     {
-      "player": "Allen Graves",
+      "player": "De'Anthony Melton",
       "tier": "watch",
       "points": [
-        "Started Monday but played only 20 minutes for 9.8 fantasy points with Immanuel Quickley back.",
-        "His last 3 still average 27.4 FP in 28.7 minutes, but Monday is the better guide to his role now.",
-        "RJ Barrett (hamstring) was doubtful Monday and close to returning, which would cut his minutes again. 12% rostered."
+        "Was a floor play yesterday. Late scratch Thursday with back spasms; day-to-day for Saturday.",
+        "Before that: 23.5 fantasy points in 21.9 minutes off the bench with Curry back.",
+        "Good rate (36.3 FP/36), but a back problem plus a bench role makes him a wait-and-see. 21% rostered."
       ]
     }
   ]
