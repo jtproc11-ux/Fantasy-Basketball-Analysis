@@ -1,10 +1,6 @@
 {
-  "yahoo_note": "Numbers include Thursday's (Dec 10) games. 'This week' is Mon Dec 7 - Sun Dec 13; most teams have 1 game left (Lakers have none). Waivers clear Dec 12. De'Anthony Melton (back spasms) and Draymond Green (neck) were late scratches Thursday and are day-to-day. Joan Beringer was ruled out Thursday with left knee soreness and is day-to-day. Terrence Shannon Jr. played through his knee bruise.",
+  "yahoo_note": "No NBA games Friday (Dec 11), so stats still run through Thursday's (Dec 10) games. 'This week' is Mon Dec 7 - Sun Dec 13; most teams have 1 game left (Dallas and the Lakers have none). Danny Wolf is no longer on the free agent list (claimed). P.J. Washington was dropped and sits on waivers until Dec 15. For Saturday: Draymond Green (neck), De'Anthony Melton (low back) and Joan Beringer (knee) are questionable.",
   "tiers": {
-    "Danny Wolf": [
-      "add",
-      "Top add: 47.9 FP in 33 min Thu; 5 straight starts"
-    ],
     "Bones Hyland": [
       "add",
       "33.0 FP last 3, 45.0 FP/36"
@@ -27,15 +23,15 @@
     ],
     "Joan Beringer": [
       "watch",
-      "Out Thu (knee), day-to-day"
+      "Questionable Sat (knee)"
     ],
     "De'Anthony Melton": [
       "watch",
-      "Late scratch Thu (back spasms)"
+      "Questionable Sat (low back)"
     ],
     "Draymond Green": [
       "hold",
-      "Late scratch Thu (neck), day-to-day"
+      "Questionable Sat (neck)"
     ],
     "Allen Graves": [
       "pass",
@@ -160,80 +156,84 @@
     "Bobby Portis": [
       "pass",
       "~17 min, 18.4 FP last 3"
+    ],
+    "P.J. Washington": [
+      "add",
+      "New top add: 30.1 FP, 37 min last 3 starts; on waivers to Dec 15"
     ]
   },
   "picks": [
     {
-      "player": "Danny Wolf",
+      "player": "P.J. Washington",
       "tier": "add",
       "points": [
-        "New top add. 47.9 fantasy points in 33 minutes Thursday, his 5th straight start.",
-        "Last 3 games: 32.7, 38.0, 47.9 (39.5 a game), up from 17.3 before that.",
-        "Projects for 24.9 FP/G. 4 games next week. Only 17% rostered.",
-        "Has missed 5 games this season, so there's some health risk."
+        "New top add. Dropped in the league and on waivers until Dec 15, so put in a claim now.",
+        "Started his last 3: 36.6, 28.6 and 25.0 fantasy points (30.1 a game) in about 37 minutes.",
+        "Highest projection on the list at 29.8 FP/G. Dallas has no game this weekend but 4 next week.",
+        "Risk: illness keeps coming back (missed 2 games in November, questionable Dec 10 but played). 59% rostered elsewhere."
       ]
     },
     {
       "player": "Bones Hyland",
       "tier": "add",
       "points": [
-        "Still a top add, now second. 24.1 fantasy points in 24 minutes Thursday, a quieter night.",
-        "33.0 a game over his last 3 and 45.0 FP/36, the best rate on the list. Highest projection at 27.6 FP/G.",
-        "Beringer (knee) and Shannon (knee) are banged up, which keeps his minutes up. 34% rostered; 3 games next week."
+        "Top add still available off waivers. 33.0 fantasy points a game over his last 3 and 45.0 FP/36, the best rate on the list.",
+        "Projects for 27.6 FP/G, second only to Washington.",
+        "Beringer (knee) is questionable and Shannon is banged up, which keeps Hyland's minutes up. 1 game Saturday, 3 next week. 35% rostered."
       ]
     },
     {
       "player": "Aaron Nesmith",
       "tier": "add",
       "points": [
-        "5 straight starts at 30-35 minutes. 29.2 fantasy points in 33 minutes Thursday.",
+        "5 straight starts at 30-35 minutes; 29.2 fantasy points Thursday.",
         "Low rate (26.8 FP/36), but the minutes carry him to a 23.7 FP/G projection.",
         "Steady: every game in the last 5 between 18.5 and 36.2. 15% rostered; 3 games next week."
-      ]
-    },
-    {
-      "player": "Gui Santos",
-      "tier": "watch",
-      "points": [
-        "Has started the last 2 games: 22.1 and 28.2 fantasy points in 22-24 minutes.",
-        "Draymond Green (neck) is day-to-day, which could keep Santos in the starting lineup.",
-        "Projects for 20.1 FP/G. Worth a claim only if Green misses more time. 8% rostered; 4 games next week."
       ]
     },
     {
       "player": "Jamal Shead",
       "tier": "floor",
       "points": [
-        "Down from add yesterday. Back on the bench Thursday: 17.4 fantasy points in 21 minutes.",
-        "His 27.6 last-3 average leans on one 45.7-point start. Bench games are 15.6-19.6.",
-        "Decent floor with 4 games next week (23.6 FP/G projection), but not a priority. 12% rostered."
+        "Back on the bench: 19.6 and 17.4 fantasy points in his last 2.",
+        "His 27.6 last-3 average leans on one 45.7-point start.",
+        "Decent floor with 4 games next week (23.6 FP/G projection), but not a priority. 11% rostered."
       ]
     },
     {
-      "player": "Terrence Shannon Jr.",
+      "player": "Gui Santos",
       "tier": "watch",
       "points": [
-        "Played through his knee bone bruise Thursday but managed only 12.0 fantasy points in 24 minutes.",
-        "Before that he averaged about 27 FP in 30-36 minutes as a starter.",
-        "Wait one more game to see if the knee is limiting him. 22% rostered."
-      ]
-    },
-    {
-      "player": "Joan Beringer",
-      "tier": "watch",
-      "points": [
-        "Ruled out Thursday with left knee soreness, his first missed game. Listed day-to-day.",
-        "Big rate (39.5 FP/36) but mostly a bench player: 15-22 minutes when he doesn't start.",
-        "Claim only if the knee checks out and he gets starts. 19% rostered."
+        "Started the last 2: 22.1 and 28.2 fantasy points.",
+        "Draymond Green (neck) is questionable again Saturday at Cleveland. If Green sits, Santos likely starts again.",
+        "Projects for 20.1 FP/G. Claim only if Green's neck lingers. 8% rostered; 4 games next week."
       ]
     },
     {
       "player": "De'Anthony Melton",
       "tier": "watch",
       "points": [
-        "Was a floor play yesterday. Late scratch Thursday with back spasms; day-to-day for Saturday.",
-        "Before that: 23.5 fantasy points in 21.9 minutes off the bench with Curry back.",
-        "Good rate (36.3 FP/36), but a back problem plus a bench role makes him a wait-and-see. 21% rostered."
+        "Questionable Saturday with low-back tightness after a late scratch Thursday.",
+        "Good rate (36.3 FP/36) and 27.3 fantasy points a game over his last 3, projecting 26.2 FP/G.",
+        "If he plays Saturday without issue, he moves up to an add. 4 games next week; 20% rostered."
+      ]
+    },
+    {
+      "player": "Joan Beringer",
+      "tier": "watch",
+      "points": [
+        "Questionable Saturday at Phoenix with left knee soreness; missed Thursday.",
+        "Big rate (39.5 FP/36, 33.4 FP last 3) but often 15-22 minutes off the bench.",
+        "Claim only if the knee checks out and he keeps starting. 18% rostered."
+      ]
+    },
+    {
+      "player": "Terrence Shannon Jr.",
+      "tier": "watch",
+      "points": [
+        "Played through a knee bruise Thursday but managed only 12.0 fantasy points in 24 minutes.",
+        "Before that he averaged about 27 FP in 30-36 minutes as a starter.",
+        "Wait for Saturday's game to see if the knee is limiting him. 22% rostered."
       ]
     }
   ]
