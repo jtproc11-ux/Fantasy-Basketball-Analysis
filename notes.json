@@ -1,41 +1,41 @@
 {
-  "yahoo_note": "Stats now include Friday's (Dec 18) games. This week runs Mon Dec 14 - Sun Dec 20; next week (Dec 21-27) is Christmas week. Gone from the free agent list (claimed): Duncan Robinson, Isaac Okoro, Sam Hauser and Jamal Shead. Keaton Wagler and Julian Strawther are listed again. Injury watch: De'Anthony Melton (left knee soreness) and Draymond Green (abdominal management) both sat Friday at Toronto; next game is Sunday at Milwaukee. Collin Gillespie (right ankle sprain) was out again Friday with no return date. Aaron Wiggins (left Achilles tendinitis) is out. Landry Shamet (right calf) was a late scratch Friday. Terrence Shannon Jr. (wrist) has missed 4 straight; next chance Monday. Joan Beringer (left knee) remains out. Keegan Murray (ankle) is out for Sacramento, so Precious Achiuwa is starting. Mark Williams is still out, so Khaman Maluach keeps starting. Franz Wagner (ankle) is due for re-evaluation around Dec 20-23; Paolo Banchero has no timeline.",
+  "yahoo_note": "Stats now include Saturday's (Dec 19) games. This week ends today (Sun Dec 20); next week (Dec 21-27) is Christmas week, and most waiver claims process Monday Dec 21. Gone from the free agent list (claimed): Tari Eason, Khaman Maluach and Brice Sensabaugh. Isaac Okoro is listed again (on waivers until Dec 23). Injury watch: De'Anthony Melton (left knee) and Draymond Green (abdominal) are questionable for Sunday at Milwaukee, as are Stephen Curry (elbow) and Gui Santos (hip). Collin Gillespie (right ankle sprain) is ruled out Sunday vs Memphis, his third straight miss, still with no timeline. Tobias Harris sits Sunday at New Orleans for calf management (first night of a back-to-back) and could return Monday. Kyrie Irving (knee management) is out for Dallas and Anthony Davis was questionable (back), which is opening minutes for Naji Marshall, Morez Johnson Jr. and Caleb Martin. Keegan Murray (ankle) is still out for Sacramento. Terrence Shannon Jr. (wrist), Joan Beringer (knee), Aaron Wiggins (Achilles) and Landry Shamet (calf) remain out or doubtful.",
   "tiers": {
-    "Tari Eason": [
-      "add",
-      "36.9 FP last 3; top ROS total"
-    ],
     "Precious Achiuwa": [
       "add",
-      "Starting for Murray; 29.5 FP last 3"
-    ],
-    "Khaman Maluach": [
-      "add",
-      "Started last 3; 25.6 min, 28.3 FP"
+      "Top ROS total; 29.5 FP last 3"
     ],
     "Jake LaRavia": [
       "add",
-      "Starter, 30.3 min last 3; 4 games"
+      "Starter, 33.0 min last 3; 4 games"
     ],
-    "Brice Sensabaugh": [
+    "Naji Marshall": [
       "add",
-      "22.5 FP/G proj; 35.7 FP/36"
+      "26.3 FP last 3; Kyrie out"
+    ],
+    "Morez Johnson Jr.": [
+      "add",
+      "Started last 3; 28.8 FP"
     ],
     "De'Anthony Melton": [
       "watch",
-      "Knee; sat Fri, 36.7 FP/36"
+      "Knee; questionable Sun, 4 games next wk"
+    ],
+    "Charles Bassey": [
+      "floor",
+      "43.1 FP/36; 4 games, waivers to Dec 22"
     ],
     "Collin Gillespie": [
       "stash",
-      "Ankle sprain; no return date"
-    ],
-    "Kevin Porter Jr.": [
-      "watch",
-      "15.8 FP last 3; Wagner nearing return"
+      "Ankle; out Sun, no timeline"
     ],
     "Draymond Green": [
       "floor",
-      "Sat Fri (abdominal); 4 games next wk"
+      "Questionable Sun; 4 games next wk"
+    ],
+    "Kevin Porter Jr.": [
+      "watch",
+      "17.9 FP last 3; Wagner re-eval soon"
     ],
     "Brook Lopez": [
       "watch",
@@ -53,17 +53,21 @@
       "watch",
       "Knee; still out"
     ],
-    "Noah Clowney": [
-      "watch",
-      "27.9 min last 3"
-    ],
     "Tobias Harris": [
       "watch",
-      "23.8 FP/G in 3 games back"
+      "Calf rest Sun; 23.8 FP/G in 3 games"
+    ],
+    "Caleb Martin": [
+      "watch",
+      "Started last 3, 29.4 min"
     ],
     "Sam Merrill": [
       "watch",
       "30.7 min last 3, 22.0 FP"
+    ],
+    "Noah Clowney": [
+      "watch",
+      "27.9 min last 3"
     ],
     "Aaron Wiggins": [
       "watch",
@@ -71,11 +75,11 @@
     ],
     "Tristan Da Silva": [
       "pass",
-      "30.4 min but 17.3 FP last 3"
+      "31.3 min but 16.4 FP last 3"
     ],
     "Keaton Wagler": [
       "pass",
-      "Back on list: 22.6 FP last 3"
+      "22.6 FP last 3; 20.3 proj"
     ],
     "Jordan Goodwin": [
       "pass",
@@ -85,53 +89,17 @@
       "pass",
       "31.6 min but 20.1 FP last 3"
     ],
-    "Isaiah Jackson": [
+    "Kevin Huerter": [
       "pass",
-      "43.1 FP/36 but 14.8 min"
-    ],
-    "Matisse Thybulle": [
-      "pass",
-      "Swings game to game"
-    ],
-    "Naji Marshall": [
-      "pass",
-      "20.8 FP last 3"
-    ],
-    "Nic Claxton": [
-      "pass",
-      "Bench, 18.8 FP last 3"
-    ],
-    "Jaxson Hayes": [
-      "pass",
-      "14.5 FP last 3"
+      "21.0 FP/G proj"
     ],
     "Kenrich Williams": [
       "pass",
       "17.9 FP last 3"
     ],
-    "Kevin Huerter": [
-      "pass",
-      "21.0 FP/G proj"
-    ],
     "Obi Toppin": [
       "pass",
       "~21 min a game"
-    ],
-    "Isaiah Stewart": [
-      "pass",
-      "Bench, ~20 min"
-    ],
-    "Caleb Martin": [
-      "pass",
-      "29.2 min but 17.6 FP last 3"
-    ],
-    "DeMar DeRozan": [
-      "pass",
-      "Bench, 17.8 FP/G season"
-    ],
-    "Landry Shamet": [
-      "pass",
-      "Calf; late scratch Fri"
     ],
     "T.J. McConnell": [
       "pass",
@@ -139,27 +107,39 @@
     ],
     "Gui Santos": [
       "pass",
-      "18.0 FP last 3"
+      "Hip; 18.0 FP last 3"
     ],
-    "Trey Lyles": [
+    "Landry Shamet": [
       "pass",
-      "16.8 FP/G season"
+      "Calf; missed Fri"
     ],
-    "Egor Dëmin": [
+    "Robert Williams": [
       "pass",
-      "Questionable; 18.8 FP/G season"
+      "41.8 FP/36 but 17.2 min"
     ],
-    "Javon Small": [
+    "Luguentz Dort": [
       "pass",
-      "17.0 min last 3"
-    ],
-    "Sidy Cissoko": [
-      "pass",
-      "17.9 FP last 3"
+      "30.5 min but 19.6 FP last 3"
     ],
     "Ryan Kalkbrenner": [
       "pass",
-      "24.1 FP last 3, 16.4 season"
+      "26.8 FP last 3, 16.8 season"
+    ],
+    "Isaac Okoro": [
+      "pass",
+      "28.4 min but 22.1 FP last 3"
+    ],
+    "Isaiah Stewart": [
+      "pass",
+      "Bench, ~20 min"
+    ],
+    "Jaxson Hayes": [
+      "pass",
+      "14.5 FP last 3"
+    ],
+    "Nic Claxton": [
+      "pass",
+      "Bench, 14.7 FP last 3"
     ],
     "Maxime Raynaud": [
       "pass",
@@ -168,80 +148,84 @@
     "Reed Sheppard": [
       "pass",
       "2 games next wk"
+    ],
+    "Javon Small": [
+      "pass",
+      "17.0 min last 3"
+    ],
+    "Egor Dëmin": [
+      "pass",
+      "Sat Fri; 18.8 FP/G season"
+    ],
+    "DeMar DeRozan": [
+      "pass",
+      "Bench, 17.7 FP/G season"
     ]
   },
   "picks": [
     {
-      "player": "Tari Eason",
-      "tier": "add",
-      "points": [
-        "Still the top rest-of-season total in the report: projects for 27.3 FP/G.",
-        "36.9 fantasy points a game over his last 3 at 27.4 minutes, and 37.1 FP per 36.",
-        "Houston plays only 2 games next week, so he's a long-term hold, not a one-week streamer. 35% rostered."
-      ]
-    },
-    {
       "player": "Precious Achiuwa",
       "tier": "add",
       "points": [
-        "Moved up from pass: back in Sacramento's starting lineup with Keegan Murray (ankle) out.",
+        "Now the top rest-of-season total in the report (1,303 points), with Tari Eason claimed.",
         "29.5 FP a game over his last 3 at 26.2 minutes; 35.6 FP per 36.",
-        "Projects for 25.3 FP/G, second-best in the report, with 3 games next week. 15% rostered.",
-        "Risk: he's bounced between starting and the bench all month, so his value drops when Murray returns."
-      ]
-    },
-    {
-      "player": "Khaman Maluach",
-      "tier": "add",
-      "points": [
-        "Moved up from pass: started Phoenix's last 3 with Mark Williams still out.",
-        "Minutes up 6.3 to 25.6 over his last 3, with 28.3 FP a game.",
-        "Projects for 23.1 FP/G; 3 games next week. 38% rostered."
+        "Keegan Murray (ankle) is still out, so the starting job holds for now. 3 games next week; 19% rostered.",
+        "Risk: his value drops when Murray returns."
       ]
     },
     {
       "player": "Jake LaRavia",
       "tier": "add",
       "points": [
-        "Moved up from watch: started the Lakers' last 3 and played 30.3 minutes a game.",
-        "23.6 FP a game over that stretch against 19.5 for the season.",
-        "Kept his starting spot when Luka Dončić returned. 4 games next week; only 7% rostered."
+        "Has started the Lakers' last 3 and his minutes are still climbing: 33.0 a game, up 7.3 from earlier in the season.",
+        "21.5 FP a game over that stretch against 19.7 for the season; projects for 23.4 FP/G.",
+        "4 games next week, among the most in the report. Only 9% rostered."
       ]
     },
     {
-      "player": "Brice Sensabaugh",
+      "player": "Naji Marshall",
       "tier": "add",
       "points": [
-        "Cooled off: 22.2 FP a game over his last 3, down from 28.9 a day earlier, at 22.4 minutes.",
-        "Still scores 35.7 FP per 36 minutes, so the points come back when the minutes do.",
-        "Projects for 22.5 FP/G; Utah plays 3 next week. 23% rostered."
+        "New pick: 26.3 FP a game over his last 3 at 25.8 minutes, up from 21.3 for the season.",
+        "33.4 FP per 36, and Kyrie Irving (knee) is out with Anthony Davis questionable (back).",
+        "Projects for 22.6 FP/G with 3 games next week. 18% rostered."
+      ]
+    },
+    {
+      "player": "Morez Johnson Jr.",
+      "tier": "add",
+      "points": [
+        "New pick: the rookie has started Dallas's last 3 and played 24.3 minutes, up 6.3.",
+        "28.8 FP a game in that stretch against 17.0 for the season; 32.8 FP per 36.",
+        "Projects for 21.1 FP/G with 3 games next week. Only 11% rostered.",
+        "Risk: his minutes likely shrink when Davis and Irving are both back."
       ]
     },
     {
       "player": "De'Anthony Melton",
       "tier": "watch",
       "points": [
-        "Sat Friday at Toronto with left knee soreness, his second straight missed game. Next game: Sunday at Milwaukee.",
-        "26.3 FP a game over his last 3 before that, and 36.7 FP per 36 minutes.",
-        "Projects for 24.7 FP/G with 4 games next week. Add him once he's cleared. 17% rostered."
+        "Questionable Sunday at Milwaukee (left knee soreness) after missing Friday.",
+        "26.3 FP a game over his last 3 healthy games and 36.7 FP per 36.",
+        "Projects for 24.7 FP/G, second in the report, with 4 games next week. Add him if he plays Sunday. 17% rostered."
+      ]
+    },
+    {
+      "player": "Charles Bassey",
+      "tier": "floor",
+      "points": [
+        "New pick: 43.1 FP per 36, the best rate in the report, but only 19.2 minutes over his last 3.",
+        "Started 2 of Golden State's last 3 with Kristaps Porziņģis out and Draymond Green questionable.",
+        "4 games next week; projects for 22.1 FP/G. On waivers until Dec 22. 18% rostered."
       ]
     },
     {
       "player": "Collin Gillespie",
       "tier": "stash",
       "points": [
-        "Right ankle sprain: out again Friday, and Phoenix hasn't given a return date.",
+        "Right ankle sprain: ruled out Sunday vs Memphis, his third straight miss, and still no return date.",
         "Was averaging 23.0 FP a game at 25.6 minutes before the injury.",
-        "Dejounte Murray is starting at point guard, so his role may be smaller when he's back. 37% rostered."
-      ]
-    },
-    {
-      "player": "Kevin Porter Jr.",
-      "tier": "watch",
-      "points": [
-        "Moved down from add: only 15.8 FP a game over his last 3 at 19.8 minutes.",
-        "Franz Wagner (ankle) is due for re-evaluation around Dec 20-23, which would cut into his minutes.",
-        "Still 36.7 FP per 36 and 4 games next week; worth it only while Wagner and Banchero are out. 25% rostered."
+        "Dejounte Murray is starting, so his role may be smaller when he's back. 37% rostered."
       ]
     }
   ]
