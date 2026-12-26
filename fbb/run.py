@@ -55,7 +55,11 @@ def main():
         if not pid:
             missing.append(p["name"]); continue
         print(f"  {name}", file=sys.stderr)
-        row, log = model.player(name, fetch.gamelog(pid, season, delay), pg, adv, prev, cfg, sch,
+        try:
+            gl = fetch.gamelog(pid, season, delay)
+        except fetch.PageNotFound:  # one player's page is gone; keep the rest of the report
+            missing.append(p["name"] + " (no game log page)"); continue
+        row, log = model.player(name, gl, pg, adv, prev, cfg, sch,
                                 ts(today), ts(week_end), ts(next_start), ts(next_end))
         if row is None:
             missing.append(p["name"] + " (no games played)"); continue

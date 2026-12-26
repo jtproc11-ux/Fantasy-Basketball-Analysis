@@ -8,6 +8,10 @@ BBREF = "https://www.basketball-reference.com"
 _last = [0.0]
 
 
+class PageNotFound(RuntimeError):
+    """The site answered 404 for one page."""
+
+
 def _get(url, dest, delay, max_age_hours=None):
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists() and dest.stat().st_size > 1000:
@@ -21,7 +25,8 @@ def _get(url, dest, delay, max_age_hours=None):
     _last[0] = time.time()
     if r.stdout.strip() != "200":
         dest.unlink(missing_ok=True)
-        raise RuntimeError(f"{url} returned HTTP {r.stdout.strip()}")
+        kind = PageNotFound if r.stdout.strip() == "404" else RuntimeError
+        raise kind(f"{url} returned HTTP {r.stdout.strip()}")
     return dest.read_text()
 
 
