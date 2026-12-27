@@ -43,6 +43,12 @@ def schedule(season, month, delay):
     return _get(f"{BBREF}/leagues/NBA_{season}_games-{month}.html", CACHE / f"sched_{season}_{month}.html", delay, 24)
 
 
+def team_page(team, season, delay, max_age_hours=6):
+    """One team's season page. Its advanced table sits inside an HTML comment, so unwrap comments."""
+    html = _get(f"{BBREF}/teams/{team}/{season}.html", CACHE / "team" / f"{team}_{season}.html", delay, max_age_hours)
+    return html.replace("<!--", "").replace("-->", "")
+
+
 def gamelog(pid, season, delay, max_age_hours=6):
     return _get(f"{BBREF}/players/{pid[0]}/{pid}/gamelog/{season}", CACHE / "gl" / f"{pid}_{season}.html", delay, max_age_hours)
 
@@ -63,6 +69,13 @@ def player_ids(pg_html):
     for pid, name in re.findall(r'data-append-csv="([a-z0-9]+)"[^>]*><a href="/players/./\1\.html">([^<]+)<', pg_html):
         ids.setdefault(name, pid)
     return ids
+
+
+def team_page_ids(html, team):
+    """(name, id) pairs and the (name, team) lookup from one team page's per-game table."""
+    m = re.search(r'<table[^>]*id="per_game_stats".*?</table>', html, re.S)
+    pairs = re.findall(r'<a href="/players/./([a-z0-9]+)\.html">([^<]+)<', m.group(0)) if m else []
+    return {n: pid for pid, n in pairs}, {(_fold(n), team): (n, pid) for pid, n in pairs}
 
 
 def resolve(name, ids):

@@ -1,5 +1,5 @@
 """Fantasy-point projections and trend metrics."""
-import io
+import io, re
 import pandas as pd
 
 TEAM = {'ATL': 'Atlanta Hawks', 'BOS': 'Boston Celtics', 'BRK': 'Brooklyn Nets', 'CHO': 'Charlotte Hornets',
@@ -15,6 +15,33 @@ TEAM = {'ATL': 'Atlanta Hawks', 'BOS': 'Boston Celtics', 'BRK': 'Brooklyn Nets',
 def table(html, table_id):
     t = pd.read_html(io.StringIO(html), attrs={"id": table_id})[0]
     return t[t["Player"] != "Player"]
+
+
+def has_table(html, table_id):
+    return re.search(rf'<table[^>]*id="{table_id}"', html) is not None
+
+
+def team_tables(pages):
+    """League-wide per-game and advanced tables put together from {team: page html}.
+
+    A traded player has a row per team; when he is on a current roster, only that team's row is
+    kept, so his PER/TS/USG/BPM cover his current team only.
+    """
+    out, on_roster = {}, set()
+    for team, html in pages.items():
+        r = pd.read_html(io.StringIO(html), attrs={"id": "roster"})[0]
+        on_roster |= {(n, team) for n in r.Player.astype(str).str.replace(r"\s*\(TW\)$", "", regex=True)}
+    rostered = {n for n, _ in on_roster}
+    for tid in ("per_game_stats", "advanced"):
+        parts = []
+        for team, html in pages.items():
+            t = pd.read_html(io.StringIO(html), attrs={"id": tid})[0]
+            t = t[t["Rk"].notna() & (t["Player"] != "Player")].copy()
+            t["Team"] = team
+            parts.append(t)
+        t = pd.concat(parts, ignore_index=True)
+        out[tid] = t[[p not in rostered or (p, tm) in on_roster for p, tm in zip(t.Player, t.Team)]]
+    return out["per_game_stats"], out["advanced"]
 
 
 def schedule_frame(htmls):

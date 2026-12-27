@@ -39,9 +39,21 @@ def main():
             players.append(dict(p))
 
     pages = fetch.league_pages(season, delay)
-    pg, adv, prev = model.table(pages["pg"], "per_game_stats"), model.table(pages["adv"], "advanced"), model.table(pages["prev"], "per_game_stats")
-    ids = fetch.player_ids(pages["pg"])
-    by_team = fetch.player_ids_by_team(pages["pg"])
+    prev = model.table(pages["prev"], "per_game_stats")
+    if model.has_table(pages["pg"], "per_game_stats") and model.has_table(pages["adv"], "advanced"):
+        pg, adv = model.table(pages["pg"], "per_game_stats"), model.table(pages["adv"], "advanced")
+        ids = fetch.player_ids(pages["pg"])
+        by_team = fetch.player_ids_by_team(pages["pg"])
+    else:  # the site sometimes serves the league pages without their tables
+        print("League stat pages have no tables; using the 30 team pages instead", file=sys.stderr)
+        team_pages = {t: fetch.team_page(t, season, delay) for t in model.TEAM}
+        pg, adv = model.team_tables(team_pages)
+        ids, by_team = {}, {}
+        for t, html in team_pages.items():
+            names, lookup = fetch.team_page_ids(html, t)
+            for n, pid in names.items():
+                ids.setdefault(n, pid)
+            by_team.update(lookup)
 
     week_end = today + timedelta(days=6 - today.weekday())          # fantasy week runs Mon-Sun
     next_start, next_end = week_end + timedelta(days=1), week_end + timedelta(days=7)
