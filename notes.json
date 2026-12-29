@@ -1,9 +1,9 @@
 {
-  "yahoo_note": "Stats run through Sunday's games. Nobody on this list can help you today: most of these players are on waivers until Dec 29, so claims start counting Tuesday. Grayson Allen, Morez Johnson Jr., Aaron Gordon and Max Strus clear Dec 30, and Pelle Larsson clears Dec 31. In the pick cards, \"this week\" runs through Sunday, Jan 3, and \"next week\" is Jan 4-10. No longer among the 75 available players read from Yahoo: Collin Gillespie (yesterday's top add) and Julian Strawther. New to the report: Max Strus, Kevin Porter Jr., Bennett Stirtz, Cam Thomas, Ron Holland and Pelle Larsson. Injuries: Grayson Allen (knee) and Landry Shamet (calf) returned Sunday. Stephen Curry (hyperextended knee) is having an MRI and is out Monday, along with Draymond Green (core) and De'Anthony Melton (knee). Terrence Shannon Jr. (wrist) and Joan Beringer (knee) are also out Monday. Shai Gilgeous-Alexander and Alex Caruso (both ankle) missed Sunday. Aaron Wiggins (Achilles) has no return date. Jalen Johnson (ankle) is due to be re-evaluated, which could cut into Luguentz Dort's role. Jalen Williams, Cason Wallace and Ajay Mitchell are long-term injuries and don't make the report.",
+  "yahoo_note": "Stats run through Monday's games. Nobody on this list can help you tonight: most of these players are on waivers until Dec 30, so claims start counting Wednesday. Pelle Larsson clears Dec 31 and Kyle Kuzma clears Jan 1. The game counts in the pick cards leave out tonight; the table's count for this week includes it. In the cards, \"this week\" runs through Sunday, Jan 3, and \"next week\" is Jan 4-10. New to the report: Kyle Kuzma, Trey Lyles and Charles Bassey. Dropped off: Keaton Wagler, Baylor Scheierman and Patrick Williams. Injuries: Stephen Curry has a bone bruise in his right knee with no structural damage. He is day-to-day, with an update expected Wednesday. Derrick Jones Jr. (groin) left Denver's game Monday after about six minutes. P.J. Washington (finger) is back in nearly all noncontact work, and Kyrie Irving (knee) is out tonight. Brandon Ingram (heel) is off the injury report, and Darius Garland (ankle) is questionable tonight. Shai Gilgeous-Alexander (ankle) is off the injury report for tonight. Jalen Johnson (ankle) and Aaron Wiggins (Achilles) will each be re-evaluated in about 7-10 days. Kuzma (abdomen) is listed out tonight. Jalen Williams, Cason Wallace and Ajay Mitchell are long-term injuries and don't make the report.",
   "tiers": {
     "Grayson Allen": [
       "add",
-      "32.2 FP Sun; clears Dec 30"
+      "32.2 FP Sun; 3 games from Wed"
     ],
     "Tre Jones": [
       "add",
@@ -11,59 +11,55 @@
     ],
     "Kevin Huerter": [
       "add",
-      "40.2 FP Sun; Cade still out"
+      "27.5 FP last 3; Cade still out"
     ],
     "Morez Johnson Jr.": [
       "add",
-      "28.5 FP last 3; clears Dec 30"
+      "28.5 FP last 3; starting"
     ],
     "Caleb Martin": [
-      "add",
-      "29.2 FP last 3; starting"
+      "watch",
+      "29.2 FP last 3; role may shrink"
     ],
     "Aaron Gordon": [
       "floor",
-      "22.9 FP/G; clears Dec 30"
+      "22.9 FP/G; 3 games from Wed"
     ],
     "Kevin Porter Jr.": [
       "watch",
-      "44.6 FP Sun; 4 games from Tue"
+      "44.6 FP Sun; plays tonight"
     ],
     "Max Strus": [
       "watch",
-      "30.6 FP last 3, up and down"
+      "30.6 FP last 3; Ingram back"
     ],
     "Luguentz Dort": [
       "watch",
       "9.1 FP Sun after 24.4 Sat"
     ],
     "Kris Dunn": [
-      "watch",
-      "24.7 FP last 3; 24 min"
+      "add",
+      "30.2 min Mon; Jones Jr. hurt"
     ],
     "Mitchell Robinson": [
       "watch",
-      "27.4 FP last 3; 21.5 min"
+      "23.2 FP Mon; 19.3 min last 3"
     ],
     "Jaxson Hayes": [
       "watch",
-      "28.8 FP Sun; Nurkić out"
+      "24.1 FP last 3; 24.6 min"
     ],
     "Gui Santos": [
       "watch",
-      "34.0 FP Sun; Curry hurt"
-    ],
-    "Keaton Wagler": [
-      "watch",
-      "31.5 FP Sun; 4 games from Tue"
+      "28.1 FP last 3; starting"
     ],
     "Sam Merrill": [
       "watch",
-      "24.2 FP last 3; 31 min"
+      "26.7 FP Mon; 30.1 min last 3"
     ],
     "Bennett Stirtz": [
       "watch",
-      "36.0 FP Sun with SGA out"
+      "36.0 FP Sun, but SGA due back"
     ],
     "Cam Thomas": [
       "watch",
@@ -75,15 +71,15 @@
     ],
     "De'Anthony Melton": [
       "watch",
-      "Knee; out Monday, 8th in a row"
+      "Knee; missed 8 in a row"
     ],
     "Terrence Shannon Jr.": [
       "watch",
-      "Wrist; out Monday"
+      "Wrist; could be back Dec 31"
     ],
     "Joan Beringer": [
       "watch",
-      "Knee; out Monday"
+      "Knee; out to about Jan 5"
     ],
     "Obi Toppin": [
       "watch",
@@ -91,7 +87,7 @@
     ],
     "Khaman Maluach": [
       "watch",
-      "Starts, but 19.5 min last 3"
+      "19.8 FP Mon in 28.9 min"
     ],
     "Ron Holland": [
       "watch",
@@ -106,8 +102,8 @@
       "13.1 FP in 10 min Sunday"
     ],
     "Jordan Goodwin": [
-      "pass",
-      "20.1 FP last 3"
+      "watch",
+      "22.6 FP last 3; 24.3 min"
     ],
     "Scoot Henderson": [
       "pass",
@@ -115,19 +111,19 @@
     ],
     "Aaron Wiggins": [
       "pass",
-      "Achilles; no return date"
+      "Achilles; recheck in 7-10 days"
     ],
     "Draymond Green": [
       "pass",
-      "Core; out Monday"
+      "Back; missed Monday"
     ],
     "Oso Ighodaro": [
       "pass",
-      "19.3 FP last 3"
+      "9.1 FP Mon; 11.9 last 3"
     ],
     "Brandon Williams": [
-      "pass",
-      "23.2 FP last 3 in 17.2 min"
+      "watch",
+      "45.5 FP Mon with Curry out"
     ],
     "Matisse Thybulle": [
       "pass",
@@ -149,17 +145,21 @@
       "pass",
       "16.4 min last 3"
     ],
-    "Baylor Scheierman": [
-      "pass",
-      "15.6 FP last 3"
-    ],
-    "Patrick Williams": [
-      "pass",
-      "Hamstring; missed Saturday"
-    ],
     "Reed Sheppard": [
       "pass",
       "12.3 FP last 3"
+    ],
+    "Kyle Kuzma": [
+      "watch",
+      "Abdomen; 24.7 FP/G"
+    ],
+    "Charles Bassey": [
+      "watch",
+      "29.9 FP Mon; bigs were out"
+    ],
+    "Trey Lyles": [
+      "pass",
+      "20.9 FP last 3; bench role"
     ]
   },
   "picks": [
@@ -167,80 +167,80 @@
       "player": "Grayson Allen",
       "tier": "add",
       "points": [
-        "Moved up from stash. Returned Sunday from a right knee injury with 32.2 FP in 34.2 minutes as a starter.",
-        "Has 32 or more FP in 4 of the last 5 games. The exception was Wednesday, when the injury ended the night after 8 minutes.",
-        "Averages 24.6 FP for the season. 37% rostered. Clears waivers Dec 30, in time for 3 games this week (Thu, Sat, Sun), then 4 next week.",
-        "Risk: the knee is only one game back, and Saturday-Sunday is a back-to-back."
+        "Has 32 or more FP in 4 of the last 5 games. The exception was Dec 23, when he left after 8 minutes with a sore knee.",
+        "Returned Sunday with 32.2 FP in 34.2 minutes as a starter. Averages 24.6 FP for the season.",
+        "41% rostered, up from 37% yesterday. Clears in time for 3 games this week (Thu, Sat, Sun), then 4 next week.",
+        "Risk: the knee. Charlotte plays tonight, so check that he got through it before the claim goes in, if you can."
       ]
     },
     {
       "player": "Tre Jones",
       "tier": "add",
       "points": [
-        "The steadiest player here: at least 21 FP in 7 straight games. Projects for 25.4 FP/G, tied for the best in the report.",
-        "Clears Dec 29, in time for all 3 games this week (Tue, Wed, Sat). Chicago then plays 5 times next week.",
-        "24.4 FP a game for the season, and played 24.4 minutes Saturday, up from the usual 20 or so. 35% rostered.",
-        "Risk: still a bench role, so the upside is limited."
+        "The steadiest player here: at least 21 FP in 7 straight games. Averages 24.4 FP and projects for 25.4.",
+        "Chicago plays 5 times next week, the most of any team in this report.",
+        "Clears in time for 2 games this week (Wed, Sat). 36% rostered.",
+        "Risk: he comes off the bench for about 20 minutes a game, so the upside is limited."
+      ]
+    },
+    {
+      "player": "Kris Dunn",
+      "tier": "add",
+      "points": [
+        "Moved up from watch. Played 30.2 minutes Monday, his third straight game above 25, and had 24.3 FP.",
+        "Derrick Jones Jr. (groin) left that game early and Dunn started the second half in his place. More minutes are likely if Jones sits.",
+        "Averages 27.9 FP over the last 5. 31% rostered. 3 games this week (Thu, Sat, Sun), then 3 next week.",
+        "Risk: Jones may not miss much time, and Rui Hachimura (illness) could return too. Dunn had 11.2 FP or less in 2 of the last 7."
       ]
     },
     {
       "player": "Kevin Huerter",
       "tier": "add",
       "points": [
-        "Moved up from watch. Had 40.2 FP in 31.8 minutes Sunday: 19 points, 6 rebounds, 4 assists and 2 blocks.",
-        "Cade Cunningham (knee) is expected to miss at least two more weeks, so the minutes should hold. Averages 27.5 FP in 28.4 minutes over the last 3.",
-        "Clears Dec 29, before all 3 games this week (Wed, Fri, Sun). 4 games next week. Only 16% rostered.",
-        "Risk: comes off the bench, and scored 14.7 FP on Saturday."
+        "Has 27 or more FP in 4 of the last 6 games, including 40.2 on Sunday. Averages 28.4 minutes over the last 3.",
+        "Clears before all 3 of Detroit's games this week (Wed, Fri, Sun). 4 games next week. Only 16% rostered.",
+        "Risk: Cade Cunningham (knee) is doing on-court work and will be reassessed in early January. The minutes could drop when he returns.",
+        "Also uneven: 14.7 FP on Saturday, 16.6 on Dec 22."
       ]
     },
     {
       "player": "Morez Johnson Jr.",
       "tier": "add",
       "points": [
-        "28.5 FP a game over the last 3 at 31.4 minutes, all starts. 20% rostered.",
-        "P.J. Washington (finger) is still out with no return date, which is what opened the starting job.",
-        "Clears Dec 30, so a claim misses Tuesday and gets 2 games this week (Fri, Sat). 4 games next week.",
-        "Risk: 18.2 FP for the season. Dereck Lively II (foot) is practicing in the G League and could return in January, which would cut into the minutes."
-      ]
-    },
-    {
-      "player": "Caleb Martin",
-      "tier": "add",
-      "points": [
-        "24 or more FP in 4 straight starts. Averages 29.2 over the last 3 at 29 minutes.",
-        "Kyrie Irving (knee) and P.J. Washington (finger) have both been out, and Dallas has won 4 in a row.",
-        "Only 11% rostered. Clears Dec 29 and gets all 3 games this week (Tue, Fri, Sat), then 4 next week.",
-        "Risk: 19.9 FP for the season. This is a short-term add that fades once Irving and Washington return."
+        "Averages 28.5 FP in 31.4 minutes over the last 3, all starts. First in the report by projected rest-of-season total.",
+        "Clears in time for 2 games this week (Fri, Sat), then 4 next week. 22% rostered.",
+        "Risk: P.J. Washington (finger), whose injury opened the starting job, is back in nearly all noncontact work. One tracker estimates a Jan 4 return.",
+        "Averages 18.2 FP for the season, so expect less once Washington is back."
       ]
     },
     {
       "player": "Aaron Gordon",
       "tier": "floor",
       "points": [
-        "A regular starter averaging 22.9 FP and 28 minutes. Had 28.9 FP on Sunday and 25.3 over the last 3.",
-        "The most widely rostered player in the report at 64%, so expect competition for the claim.",
-        "Clears Dec 30, in time for 3 games this week (Thu, Fri, Sun). 3 next week.",
-        "Risk: the upside is modest. Topped 29 FP in none of the last 7 games."
+        "A regular starter averaging 22.9 FP in 28 minutes, and 25.3 FP over the last 3.",
+        "3 games this week after clearing (Thu, Fri, Sun), then 3 next week.",
+        "63% rostered, the most in the report, so expect competition for the claim.",
+        "Risk: the upside is modest. He hasn't topped 29 FP in any of the last 7 games."
       ]
     },
     {
-      "player": "Kevin Porter Jr.",
+      "player": "Caleb Martin",
       "tier": "watch",
       "points": [
-        "New to the report. Had 44.6 FP in 23.6 minutes Sunday, a day after leaving a game early with a sore hip.",
-        "Paolo Banchero and Franz Wagner (both ankle) have been out, which leaves Orlando short on scoring.",
-        "Clears Dec 29, before 4 games this week (Tue, Thu, Fri, Sun). 4 more next week. 19% rostered.",
-        "Risk: averages just 17.6 minutes, and topped 26 FP only once in the last 7. Another good game Tuesday would make this an add."
+        "Moved down from add. Still producing: 24 or more FP in 4 straight starts, and 29.2 over the last 3.",
+        "The opening may be closing. Washington is nearing a return, and Kyrie Irving (knee) is out tonight but listed as day-to-day by some outlets.",
+        "Only 2 games left this week after clearing (Fri, Sat), then 4 next week. 13% rostered.",
+        "Averages 19.9 FP for the season and is playing with a splint on the right thumb. A fine short-term add if the players above are gone."
       ]
     },
     {
-      "player": "Max Strus",
+      "player": "Brandon Williams",
       "tier": "watch",
       "points": [
-        "New to the report. Had 38.8 FP in 32.7 minutes Sunday, with 11 points, 9 rebounds, 4 assists and 4 steals.",
-        "Started because Brandon Ingram (heel) and Darius Garland (ankle) were out. Garland's next chance to return is Tuesday.",
-        "Clears Dec 30, in time for 3 games this week (Thu, Fri, Sun). 20% rostered.",
-        "Risk: very uneven. The last 4 games were 10.3, 41.4, 11.6 and 38.8 FP. Worth adding only if Ingram or Garland stays out."
+        "Had 45.5 FP in 21.7 minutes Monday, with a career-high 34 points, while Stephen Curry was out.",
+        "Curry has a bone bruise in his knee but no structural damage. He is day-to-day, with an update expected Wednesday.",
+        "2 games this week after clearing (Wed, Sat), then 3 next week. 6% rostered.",
+        "Risk: averages 16.3 minutes, and was between 16 and 30 FP in the 6 games before Monday. Worth adding only if Curry is ruled out for longer."
       ]
     }
   ]
